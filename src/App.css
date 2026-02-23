@@ -1,0 +1,14 @@
+.App {
+  min-height: 100vh;
+  display: block;
+  padding: 20px;
+  color: black;
+  background: white;
+}
+.menu-item, .menu {
+  display: block;
+  color: black;
+  border: 1px solid black;
+  margin: 5px;
+  padding: 5px;
+}
